@@ -21,7 +21,7 @@ Much of my work has focused on two questions:
 
 Currently, I am a postdoc at UC Berkeley with [Laura Waller](http://www.laurawaller.com/). Previously, I did my PhD at MIT with [Polina Golland](https://people.csail.mit.edu/polina/). 
 
-My CV as of 8/2026 is available [here](../docs/Nalini_Singh_CV.pdf).
+My CV as of 12/2026 is available [here](../docs/Nalini_Singh_CV.pdf).
 
 &nbsp;
 ## Selected Projects
