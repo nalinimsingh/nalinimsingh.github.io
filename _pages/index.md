@@ -27,11 +27,11 @@ My CV as of 12/2026 is available [here](../docs/Nalini_Singh_CV.pdf).
 ## Selected Projects
 For full publication list, see [Google Scholar](https://scholar.google.com/citations?user=HayuQmIAAAAJ).
 
-**A Gaussian Parameterization for Direct Atomic Structure Identification in Electron Tomography** <br>
+**Gaussian Splatoms: Direct Atomic Structure Identification in Electron Tomography** <br>
 Reformulating atomic electron tomography to optimize Gaussian atoms instead of voxelgrids, improving reconstructions and directly identifying atomic structures.
 <br>
-*International Conference on Computational Photography*, 2025. <br>
-[Full Paper](https://arxiv.org/abs/2611.23444) [Conf Paper](https://arxiv.org/abs/2512.15034) [Code](https://github.com/nalinimsingh/gaussian-atoms) [Video](https://youtu.be/7c1cRX8PeVQ?t=1850)
+*In submission*<br>
+[Full Paper](https://arxiv.org/abs/2611.23444) [ICCP Paper](https://arxiv.org/abs/2512.15034) [Code](https://github.com/nalinimsingh/gaussian-atoms) [Video](https://youtu.be/7c1cRX8PeVQ?t=1850)
 
 
 **Data Consistent Deep Rigid MRI Motion Correction** <br>
